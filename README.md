@@ -1,5 +1,5 @@
 # IVC-github
-Lab record for ivc
-NAME:Manoj.c
-PROG:BCA(hons)
-SECTION:"A"
+this is my first lab 
+NAME : Manoj c
+SECTION : "A"
+LOCATION :banglore
